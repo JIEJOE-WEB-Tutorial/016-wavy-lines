@@ -1,6 +1,6 @@
 # 16 - SVG波纹线条效果
-<a href="https://www.bilibili.com/video/BV1H6eyzYE3V">
-<img src="https://i0.hdslb.com/bfs/archive/2a669f0c678d02bdd52667cf67a4bec36d83fa45.jpg" width="70%">
+<a href="https://www.bilibili.com/video/BV1ABC7BYEk">
+<img src="https://i2.hdslb.com/bfs/archive/bb614d19edf44b96302bbe25744bb54db9912b8f.jpg" width="70%">
 </a>
 
 **👆👆点击跳转: Bilibili📺教程视频链接**
