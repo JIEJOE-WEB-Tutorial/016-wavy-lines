@@ -15,4 +15,5 @@
 ## **Notice⚠️**
 - 该效果取自Antoine Wodniack的[CodePen](https://codepen.io/wodniack/pen/abeMZXQ)，文件目录中已给出该效果的原压缩包
 - 简化后的内容去掉了原来的柏林噪声波动、有能力的小伙伴可以在原内容上继续研究带噪声影响的效果
+- 添加了噪声完整效果的具体落地展示、可以去查看Antoine Wodniack的[个人网站](https://wodniack.dev/)
 
